@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CheckOut</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top-bar">
+    <h1>Glow</h1>
+    <div class="cart-icon"><img src="parcel.png"></div>
+  </header>
+
+  <div class="main-wrap">
+    <!-- Left side form -->
+    <div class="left-side">
+      <div class="card-box">
+        <h2>Contact <a href="#">Sign in</a></h2>
+        <input type="text" placeholder="Email or mobile phone number">
+        <label class="check-row">
+          <input type="checkbox"> Email me with news and offers
+        </label>
+      </div>
+
+      <div class="card-box">
+        <h2>Delivery</h2>
+        <div class="field">
+          <label for="country">Country/Region</label>
+          <select id="country">
+            <option value="Pakistan">Pakistan</option>
+          </select>
+        </div>
+
+        <div class="row">
+          <input type="text" placeholder="First name">
+          <input type="text" placeholder="Last name">
+        </div>
+
+        <input type="text" placeholder="Address">
+
+        <div class="row">
+          <input type="text" placeholder="City">
+          <input type="text" placeholder="Postal code (optional)">
+        </div>
+
+        <div class="field">
+          <input type="tel" placeholder="Phone">
+          <span class="hint" title="In case we need to contact you about your order.">?</span>
+        </div>
+
+        <label class="check-row">
+          <input type="checkbox"> Save this information for next time
+        </label>
+      </div>
+
+      <div class="card-box ship-pay-box">
+        <div class="ship-box">
+          <h2>Shipping method</h2>
+          <div class="ship-line">
+            <span>Shipping</span>
+            <span class="price">Rs 200.00</span>
+          </div>
+        </div>
+
+        <!-- ✅ Added Tax Section -->
+        <div class="ship-line">
+          <span>Tax</span>
+          <span class="price">Rs 150.00</span>
+        </div>
+
+        <div class="pay-box">
+          <h2>Payment</h2>
+          <p>All transactions are secure and encrypted.</p>
+
+          <label class="radio-box">
+            <input type="radio" name="payment" value="cod" checked>
+            <span>Cash on Delivery (COD)</span>
+          </label>
+          <label class="radio-box">
+            <input type="radio" name="payment" value="bank">
+            <span>Bank Deposit</span>
+          </label>
+          <label class="radio-box">
+            <input type="radio" name="payment" value="creadit">
+            <span>Credit Card</span>
+          </label>
+          <label class="radio-box">
+            <input type="radio" name="payment" value="easypaisa">
+            <span>EasyPaisa</span>
+          </label>
+          <label class="radio-box">
+            <input type="radio" name="payment" value="jazzcash">
+            <span>JazzCash</span>
+          </label>
+        </div>
+
+        <div class="bill-box">
+          <h2>Billing address</h2>
+          <label class="radio-box">
+            <input type="radio" name="billing" value="same" checked>
+            <span>Same as shipping address</span>
+          </label>
+          <label class="radio-box">
+            <input type="radio" name="billing" value="different">
+            <span>Use a different billing address</span>
+          </label>
+          <!-- Billing Address Input -->
+          <input type="text" placeholder="Billing address">
+        </div>
+
+        <button class="order-btn">Complete order</button>
+      </div>
+
+      <footer class="footer">
+        <p>All rights reserved Glow</p>
+      </footer>
+    </div>
+
+    <!-- Right side summary -->
+    <div class="right-side">
+      <div class="item-line">
+        <div class="prod-info">
+          <div class="img-wrap">
+            <img src="product.webp" width="53px" height="70px">
+          </div>
+          <span>Brightening Moisturizer</span>
+        </div>
+        <span class="price">Rs 3,998.00</span>
+      </div>
+
+      <div class="discount-wrap">
+        <input type="text" placeholder="Discount code" class="disc-input">
+        <button class="apply-btn">Apply</button>
+      </div>
+
+      <div class="summary">
+        <div class="line">
+          <span>Subtotal</span>
+          <span>Rs 3,998.00</span>
+        </div>
+        <div class="line">
+          <span>Shipping</span>
+          <span>Rs 200.00</span>
+        </div>
+        <!-- ✅ Added Tax in Summary as well -->
+        <div class="line">
+          <span>Tax</span>
+          <span>Rs 150.00</span>
+        </div>
+      </div>
+
+      <div class="total-line">
+        <span>Total</span>
+        <span class="total">
+          <small>PKR</small> Rs 4,348.00
+        </span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
